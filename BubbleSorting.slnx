@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BubbleSorting.vcxproj" Id="b7e9b41f-6e33-4732-8d38-aba4b7c89313" />
+</Solution>
